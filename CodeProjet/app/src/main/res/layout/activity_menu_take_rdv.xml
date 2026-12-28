@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MenuTakeRDVActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textViewTitleTakeRDV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Prendre un RDV" />
+
+        <TextView
+            android:id="@+id/textViewProLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Professionnel :" />
+
+        <Spinner
+            android:id="@+id/comboPro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/textViewDateLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Date :" />
+
+        <CalendarView
+            android:id="@+id/calendarRDV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/textViewHeureLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Heure :" />
+
+        <Spinner
+            android:id="@+id/comboH"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/buttonSaveRDV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:onClick="clicButtonSaveRDV"
+            android:text="Sauvegarder le RDV" />
+
+        <TextView
+            android:id="@+id/textViewMessageRDV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
